@@ -1,166 +1,228 @@
-<p align="center">
-  <img src="assets/icon-512.png" width="110" alt="YOY AI" />
-</p>
+# YOY AI
 
-<h1 align="center">YOY AI</h1>
+**The AI that actually runs your computer.**
 
-<p align="center">
-  <strong>You Own Your AI.</strong><br/>
-  A free, open-source AI agent that works <em>your</em> real computer - your browser, your apps, your files - not a sandbox in the cloud.
-</p>
+Not a chatbot. Not a search box. YOY is an AI agent that lives on your machine — it clicks, types, browses, builds documents, controls your apps, and finishes the job while you do something else.
 
-<p align="center">
-  <a href="https://yoyai.io"><img alt="Website" src="https://img.shields.io/badge/website-yoyai.io-0f172a?style=flat-square"></a>
-  <a href="https://github.com/yoy-ai/yoyai-app/releases/latest"><img alt="Download" src="https://img.shields.io/badge/download-macOS%20%C2%B7%20Windows-2563eb?style=flat-square"></a>
-  <img alt="Licence" src="https://img.shields.io/badge/licence-Apache--2.0-16a34a?style=flat-square">
-  <img alt="Price" src="https://img.shields.io/badge/price-free-brightgreen?style=flat-square">
-</p>
+[Website](https://yoyai.io) · [Download](https://yoyai.io/#download) · [Docs](#-getting-started) · [Contributing](#-contributing)
 
 ---
 
-##  What is YOY?
+## Why YOY exists
 
-**YOY** means **You Own Your AI**.
+Every AI assistant today stops at the same wall: **it can tell you what to do, but it can't do it.**
 
-Most AI agents live in the cloud. YOY lives on **your** computer. It sees your screen, moves your mouse and keyboard, and works inside the sites you are **already logged into** - without you ever handing over a password. It remembers you across every conversation, and **you** choose which AI model is behind it.
+Ask ChatGPT to file your invoices and it writes you a guide. Ask YOY and it opens your accounting app, finds the invoices, files them, and sends you the confirmation.
 
-| | YOY | Typical cloud assistant |
+That difference — **from *telling* to *doing*** — is the only thing YOY does. Everything below exists to make that reliable.
+
+### The 30-second pitch
+
+| | Typical AI assistant | **YOY** |
 |---|---|---|
-| Where it runs | **Your own desktop** | Someone else's server |
-| Your logged-in sessions | **Uses them directly** | Cannot reach them |
-| Your files & apps | **Real, full control** | Sandbox only |
-| Memory | **Local, layered, yours** | Cloud, resets, compacted away |
-| Model choice | **Bring your own key - 300+ models, 35 providers** | Locked to one model |
-| Price | **Free. No subscription, no seat count, no feature gate** | Monthly cap, then upsell |
+| Where it works | A chat window | **Your actual desktop** |
+| Can it click a button? | No | **Yes** — real mouse, real keyboard |
+| Can it use your apps? | No | **Yes** — Excel, Figma, VS Code, Slack, anything installed |
+| Can it use your logged-in browser? | No | **Yes** — your sessions, your accounts |
+| Does it finish long jobs? | No | **Yes** — runs tasks to completion, reports back |
+| Works while you sleep? | No | **Yes** — NightShift |
 
 ---
 
-##  It works your real computer
+## What YOY can do
 
-YOY takes control of your actual browser - Chrome, Safari or Edge - and works inside every website and cloud app you are already signed in to: clicking, typing, filling forms, finishing tasks end to end. It also drives your desktop and the apps on it, right in front of you. You watch it work.
+Start simple. Go as deep as you need.
 
-Cloud agents are trapped in a headless sandbox: they can read a page, but they cannot touch your real desktop, your real files, or the session you are actually signed into.
+### 🖥️ Desktop automation — *it moves the mouse, not just the chat*
 
-##  Memory that actually remembers you
+YOY controls your real computer. It reads the screen, finds the right button, clicks it, types into the right field, and verifies the result.
 
-YOY's **DCI Memory Architecture** layers long-term knowledge, daily context, semantic recall and learned lessons into one living memory that keeps learning about you.
+**When you'd use it:** filling the same web form 40 times, renaming 300 files by a rule you can describe in one sentence, clicking through a legacy app that has no API.
 
-- **92.73%** long-term memory accuracy on the LoCoMo benchmark
-- No context-compaction amnesia
-- Point YOY at your existing folders and documents - instantly searchable
-- **Export and import anytime.** Memories stay on your machine. Bring memories in from ChatGPT, Claude or Gemini and use them immediately.
+**Why it works when others don't:** YOY reads the accessibility tree first (fast, exact, no guessing from pixels), and only falls back to pixel vision when the app genuinely has no structured UI — canvas apps, games, custom renderers.
 
-##  Bring your own key - 300+ models, 35 providers
+### 🌐 Browser automation — *your logins, your tabs, your real browser*
 
-Use your preferred provider and your own key, paying them directly at **wholesale API rates** - not the retail markup a chat app charges. Save multiple keys and let YOY follow your preferred order when a route is unavailable.
+YOY drives the browser you're already signed into. No separate sandbox. No re-login. No "please authenticate again."
 
-**No lock-in.** YOY never forces you onto a model, and never proxies your key through YOY servers.
+**When you'd use it:** pulling data from a dashboard behind SSO, submitting a supplier form, checking an order status across five sites, batch-downloading statements.
 
-##  Local-first and permission-aware
+**The detail that matters:** YOY checks *which* browser and *which* account it's acting as **before** touching anything. If you're signed in as your personal account but the task needs the company one, YOY stops and tells you — it does not silently act as the wrong identity.
 
-- Memories, work and data stay **on your computer**
-- **No inbound ports** opened
-- Grant or revoke any permission at any time
-- Keys stored in OS-encrypted storage (macOS Keychain / Windows DPAPI)
+### 🧩 App control — *any app installed on your machine*
 
-##  Extensions that add real reach
+Excel, PowerPoint, Word, VS Code, Figma, Blender, LibreOffice, Final Cut, Numbers, Keynote — YOY discovers what's installed and drives it through its native interface.
 
-Gmail, Calendar, Notion, GitHub, Figma, Shopify, Blender, AutoCAD - and **170+ official MCP apps**. Tell YOY "install Notion" and it is connected.
+**When you'd use it:** "Add a summary slide to last quarter's deck", "convert these 60 videos", "recolour every layer in this Figma file".
 
-##  Built-in voices, 60+ languages
+### 📄 Documents that look like a professional made them
 
-Natural voice in the box - no setup, no extra apps. Speak to YOY and hear it answer back across 60+ languages.
+Real `.docx`, `.xlsx`, `.pptx`, `.pdf` — with tables, charts, diagrams, real photographs, consistent typography, and a design template. Not a wall of text dumped into a file.
 
----
+**When you'd use it:** client reports, board packs, proposals, audits — anything you'd be embarrassed to hand over looking rough.
 
-##  The two update systems
+### 🎬 Media, voice, and vision
 
-YOY keeps itself current through **two independent systems**, both automatic.
+Generate images. Edit video. Understand what's inside a video (YOY watches it — hears the audio *and* sees the keyframes). Read a screenshot. Transcribe audio. Speak back.
 
-### 1. The AI model registry - one source of truth
+**When you'd use it:** "what does this 40-minute webinar actually say — give me the five decisions", "make me a hero image for this landing page", "read this scanned invoice".
 
-Every provider, model, capability and price lives in a single published registry - **[`yoy-ai/registry`](https://github.com/yoy-ai/registry)** - the *only truth* for what YOY can connect to.
+### 🧠 What makes it hold together
 
-- **Registry feed** - the model catalogue is published as a versioned production file. YOY reads it, so a new model or a changed endpoint reaches every install without shipping a new app.
-- **API key tab** - you add and manage your own provider keys per provider, kept in OS-encrypted storage.
-- **Specialty tab** - routes specialised work (vision, transcription, image, video, music) to the model best suited for it.
-- **Internal resolution** - when the app asks for a model, the internal layer resolves it against the registry, applies your key order, and falls back cleanly when a route is unavailable.
+Most agents are impressive for one turn and useless by turn twenty. YOY has memory and orchestration built in:
 
-Because the registry is separate from the app build, the catalogue can be corrected the same day a provider changes something - no waiting for a release.
-
-### 2. The release feed - the app updates itself
-
-Every build is published to this account's release feeds and signed for its platform.
-
-- **macOS** builds are signed and **notarized by Apple**, published to [`yoy-ai/yoyai-app` releases](https://github.com/yoy-ai/yoyai-app/releases), with a separate update feed for the ZIP channel.
-- **Windows** builds are published to their own release feed.
-- On launch, YOY **checks the release feed, verifies the signature, and installs in the background**. You can also check manually in **Settings -> About -> Check for updates**.
-- The check runs **once per session**, so it never nags and never fights itself.
-
----
-
-##  Download
-
-| Platform | Download |
+| System | What it actually does for you |
 |---|---|
-| **macOS** (Apple Silicon & Intel) | **[Latest release](https://github.com/yoy-ai/yoyai-app/releases/latest)** |
-| **Windows** | **[Latest release](https://github.com/yoy-ai/yoyai-app-windows/releases/latest)** |
+| **AME** — Autonomous Mission Engine | Breaks a big goal into units, runs them in dependency order, survives a crash, resumes where it stopped. You say "get the site launch-ready" — it works the list. |
+| **DCI Memory** | Remembers your projects, decisions, preferences, and past mistakes — across sessions, not just this chat. Stops repeating the same failure twice. |
+| **NightShift / Daybreak** | You sleep 8 hours, YOY works 8 hours, you wake up to a report of what got done and what needs you. |
+| **Topics & Steering** | Long projects stay organised into topics. You can steer mid-flight without restarting. |
+| **Scheduler** | "Every Monday at 9am, check the pipeline and brief me." It runs without you. |
+| **Dedup guard** | Stops the agent from generating the same report five times because it forgot it already did. |
+| **Code Intelligence** | Reads and edits real codebases — impact analysis, tests, lint, git — not just single files. |
+| **Extensions / Skills** | Pluggable capability packs. Add specialist skills without touching the core. |
 
-YOY is **free**. There is no subscription, no seat count and no feature gate. You pay only your own AI provider for the tokens you use, at their wholesale rate.
+### 🔒 Security posture
 
-### macOS first launch
+YOY runs **on your machine**, with **your** credentials. Your data doesn't get shipped to a third-party automation cloud.
 
-YOY is signed and notarized by Apple. On first launch macOS asks for the permissions YOY needs - **Accessibility** (mouse & keyboard), **Screen Recording** (to see the screen) and **Microphone** (for voice). Each one is optional and revocable at any time in **System Settings -> Privacy & Security**.
-
----
-
-##  How it is built
-
-| Layer | What it does |
-|---|---|
-| **Desktop shell** | Electron app for macOS and Windows - tray, windows, permissions, updates |
-| **Model registry** | Single published catalogue of providers, models, capabilities and prices |
-| **Runtime** | Tool dispatch, browser control (CDP + native), desktop control, app control |
-| **Memory** | DCI architecture - long-term facts, daily logs, semantic recall, lessons |
-| **Creative** | Documents, spreadsheets, charts, diagrams, images, video, music, voice |
-| **Extensions** | MCP client plus 170+ packaged app connections |
-
-Source layout, platform build notes and contribution rules live in **[`yoy-ai/yoyai-app`](https://github.com/yoy-ai/yoyai-app)**.
+- **Local-first execution** — the work happens where the files are.
+- **Explicit gates** before destructive or commercial actions (delete, buy, pay, send).
+- **Identity verification** before acting as you on a site.
+- **No silent side effects** — you get told what it's about to do when it's irreversible.
+- **BYOK** — bring your own AI provider keys. You control the model, and the bill.
 
 ---
 
-##  Repositories
+## Getting started
 
-| Repository | What it is |
-|---|---|
-| **[yoyai-app](https://github.com/yoy-ai/yoyai-app)** | The YOY AI Agent - macOS & Windows desktop app (Apache-2.0) |
-| **[registry](https://github.com/yoy-ai/registry)** | The only-truth AI provider & model registry (production feed) |
-| **[yoy-ai](https://github.com/yoy-ai/yoy-ai)** | This page - who we are |
+### Download
+
+| Platform | File | Notes |
+|---|---|---|
+| **macOS (Apple Silicon)** | `YOY-AI-<version>-arm64.dmg` | Signed & notarized (Developer ID) |
+| **macOS (Intel)** | `YOY-AI-<version>.dmg` | Signed & notarized (Developer ID) |
+| **Windows** | `YOY-AI-Setup-<version>.exe` | Signed installer |
+
+Grab the latest from the [releases page](../../releases/latest), or from [yoyai.io](https://yoyai.io).
+
+**macOS first launch:** the app is notarized by Apple, so Gatekeeper opens it without the "unidentified developer" warning. If you still see a prompt, right-click → Open.
+
+**Windows first launch:** SmartScreen may ask once for confirmation on a new publisher. Click "More info" → "Run anyway".
+
+### First five minutes
+
+1. **Open YOY.** It asks for an AI provider — use your own key (BYOK), or a hosted option.
+2. **Ask it to do one small real thing.** Not a question — an action. *"Open Safari, go to my bank, and tell me my balance."*
+3. **Watch it work.** You'll see it read the screen, act, and verify.
+4. **Then give it something you've been putting off.** That's where it earns its place.
+
+### System requirements
+
+- **macOS** 12 (Monterey) or later · Apple Silicon or Intel
+- **Windows** 10 (21H2) or later · x64
+- **Disk** ~1 GB free (plus space for your own work)
+- **AI provider** — your own API key (OpenAI, Anthropic, DeepSeek, Z.ai, local models, or others)
 
 ---
 
-##  Community & contributing
+## Open source
 
-YOY is large, fast-moving, and will never be finished. Bug reports, ideas and pull requests are genuinely welcome - that is how this gets better.
+YOY is **open source** — you can read every line, audit it, run it, and build on it.
 
--  **Found a bug?** [Open an issue](https://github.com/yoy-ai/yoyai-app/issues)
--  **Question or idea?** [Discussions](https://github.com/yoy-ai/yoyai-app/discussions)
--  **Want to fix something?** Read [CONTRIBUTING.md](https://github.com/yoy-ai/yoyai-app/blob/main/CONTRIBUTING.md) - a one-time [CLA](https://github.com/yoy-ai/yoyai-app/blob/main/CLA.md) is required before your first PR is merged
--  **Security issue?** **Do not open a public issue** - email **security@yoyai.io**
+### Licence
+
+**Apache License 2.0** — permissive, patent-safe, business-friendly.
+
+You may use, modify, and distribute YOY, including commercially. If you modify it, keep the notice. That's it.
+
+### Contributor License Agreement (CLA)
+
+We ask contributors to sign a lightweight CLA before a pull request is merged. This keeps the project's licensing coherent — it does **not** take your work away from you. You keep your copyright; you grant the project the rights it needs to ship your contribution under Apache 2.0 now and in future versions.
+
+### Trademark
+
+The **YOY AI** name, wordmark, and logo are trademarks of YOY AI Limited. Apache 2.0 grants you rights to the *code* — not to our brand. You're very welcome to fork and build; please don't ship it under our name or marks in a way that implies it's official.
+
+Full policy: [`TRADEMARK.md`](TRADEMARK.md).
+
+### What we hold back
+
+Some things stay in the hosted/commercial build and are **not** in this repository:
+
+- Managed cloud AI capacity (you can BYOK instead — the local engine is fully open)
+- Our production signing keys and release credentials (obviously)
+- Customer data and internal operations tooling
+
+The **engine** — agents, automation, memory, orchestration, desktop and browser control — is open. That's the part that matters.
 
 ---
 
-##  Licence
+## Contributing
 
-The source code is licensed under the **Apache License 2.0**. You may use, modify and redistribute it, including commercially, as long as the notices stay intact.
+We actively want contributors. Bug reports, fixes, features, docs, translations — all welcome.
 
-**The YOY name and logo are not covered by the code licence.** See [TRADEMARK.md](https://github.com/yoy-ai/yoyai-app/blob/main/TRADEMARK.md).
+```bash
+# Fork, then:
+git clone https://github.com/<you>/yoy-ai.git
+cd yoy-ai
+# follow CONTRIBUTING.md for setup
+```
 
-`Copyright 2026 YOY AI Limited.`
+**Before you open a PR:**
+- Read [`CONTRIBUTING.md`](CONTRIBUTING.md) — branch naming, commit style, test commands.
+- Run the test suite for the area you touched.
+- One logical change per PR. Small PRs get reviewed fast.
+- Sign the CLA (a bot will prompt you on your first PR).
+
+**Good first contributions:** documentation gaps, platform-specific quirks (a Windows app that misbehaves), accessibility-tree mappings for a popular app, translations.
+
+**Reporting a bug:** use the issue template and include your OS, YOY version, and what you asked it to do. The more concrete, the faster it's fixed.
 
 ---
 
-<p align="center">
-  <strong>YOY - You Own Your AI.</strong><br/>
-  <a href="https://yoyai.io">yoyai.io</a>
-</p>
+## Releases
+
+Every release ships with notes describing what changed, what was fixed, and what to know before upgrading.
+
+| Version | Date | Highlights |
+|---|---|---|
+| **1.7.1** | 2026-12 | Signed & notarized macOS builds (arm64 + Intel); Windows installer pipeline |
+| 1.7.0 | 2026-11 | AME mission engine; NightShift reports |
+| 1.6.x | 2026-10 | DCI memory consolidation; code intelligence |
+
+See [CHANGELOG.md](CHANGELOG.md) and the [releases page](../../releases) for full history.
+
+**Auto-update:** YOY checks for updates on launch and can install them silently. You can also update manually from the app menu.
+
+---
+
+## Roadmap
+
+- **Deep app coverage** — richer native mappings for the top 100 desktop apps
+- **Multi-agent teams** — several specialists working one problem in parallel
+- **Sharper local models** — smaller, faster on-device inference
+- **Community skill marketplace** — install capability packs in one click
+
+Priorities are set by real user friction. If something blocks you, open an issue — that's how the list gets reordered.
+
+---
+
+## Who's behind it
+
+**YOY AI Limited** — built by a small team that got tired of AI that talks instead of works.
+
+We ship on macOS and Windows, we use it every day, and we're opening it up because the interesting parts should be inspectable.
+
+---
+
+## Links
+
+- 🌐 **Website** — [yoyai.io](https://yoyai.io)
+- ⬇️ **Download** — [yoyai.io/#download](https://yoyai.io/#download)
+- 🐛 **Issues** — [github.com/yoy-ai/yoy-ai/issues](../../issues)
+- 💬 **Discussions** — [github.com/yoy-ai/yoy-ai/discussions](../../discussions)
+
+---
+
+<sub>YOY AI — the AI that actually runs your computer. Apache-2.0. © YOY AI Limited.</sub>
