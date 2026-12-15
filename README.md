@@ -69,13 +69,10 @@ Generate images. Edit video. Understand what's inside a video (YOY watches it �
 
 ### 🧠 What makes it hold together
 
-Most agents are impressive for one turn and useless by turn twenty. YOY has memory and orchestration built in:
+Most agents are impressive for one turn and useless by turn twenty. YOY keeps working context built in:
 
 | System | What it actually does for you |
 |---|---|
-| **AME** — Autonomous Mission Engine | Breaks a big goal into units, runs them in dependency order, survives a crash, resumes where it stopped. You say "get the site launch-ready" — it works the list. |
-| **DCI Memory** | Remembers your projects, decisions, preferences, and past mistakes — across sessions, not just this chat. Stops repeating the same failure twice. |
-| **NightShift / Daybreak** | You sleep 8 hours, YOY works 8 hours, you wake up to a report of what got done and what needs you. |
 | **Topics & Steering** | Long projects stay organised into topics. You can steer mid-flight without restarting. |
 | **Scheduler** | "Every Monday at 9am, check the pipeline and brief me." It runs without you. |
 | **Dedup guard** | Stops the agent from generating the same report five times because it forgot it already did. |
@@ -188,8 +185,8 @@ Every release ships with notes describing what changed, what was fixed, and what
 | Version | Date | Highlights |
 |---|---|---|
 | **1.7.1** | 2026-12 | Signed & notarized macOS builds (arm64 + Intel); Windows installer pipeline |
-| 1.7.0 | 2026-11 | AME mission engine; NightShift reports |
-| 1.6.x | 2026-10 | DCI memory consolidation; code intelligence |
+| 1.7.0 | 2026-11 | Reliability and performance improvements |
+| 1.6.x | 2026-10 | Memory consolidation; code intelligence |
 
 See [CHANGELOG.md](CHANGELOG.md) and the [releases page](../../releases) for full history.
 
