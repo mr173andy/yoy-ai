@@ -25,7 +25,7 @@ That difference — **from *telling* to *doing*** — is the only thing YOY does
 | Can it use your apps? | No | **Yes** — Excel, Figma, VS Code, Slack, anything installed |
 | Can it use your logged-in browser? | No | **Yes** — your sessions, your accounts |
 | Does it finish long jobs? | No | **Yes** — runs tasks to completion, reports back |
-| Works while you sleep? | No | **Yes** — NightShift |
+| Works while you sleep? | No | **Yes** — scheduled tasks run unattended |
 
 ---
 
