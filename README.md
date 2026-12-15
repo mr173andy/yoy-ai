@@ -73,6 +73,7 @@ Most agents are impressive for one turn and useless by turn twenty. YOY keeps wo
 
 | System | What it actually does for you |
 |---|---|
+| **DCI Memory** | Layered long-term memory that survives context compaction — facts, daily context, semantic recall, learned lessons. |
 | **Topics & Steering** | Long projects stay organised into topics. You can steer mid-flight without restarting. |
 | **Scheduler** | "Every Monday at 9am, check the pipeline and brief me." It runs without you. |
 | **Dedup guard** | Stops the agent from generating the same report five times because it forgot it already did. |
@@ -142,18 +143,6 @@ We ask contributors to sign a lightweight CLA before a pull request is merged. T
 The **YOY AI** name, wordmark, and logo are trademarks of YOY AI Limited. Apache 2.0 grants you rights to the *code* — not to our brand. You're very welcome to fork and build; please don't ship it under our name or marks in a way that implies it's official.
 
 Full policy: [`TRADEMARK.md`](TRADEMARK.md).
-
-### What we hold back
-
-Some things stay in the hosted/commercial build and are **not** in this repository:
-
-- Managed cloud AI capacity (you can BYOK instead — the local engine is fully open)
-- Our production signing keys and release credentials (obviously)
-- Customer data and internal operations tooling
-
-The **engine** — agents, automation, memory, orchestration, desktop and browser control — is open. That's the part that matters.
-
----
 
 ## Contributing
 
