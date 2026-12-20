@@ -8,6 +8,16 @@ Not a chatbot. Not a search box. YOY is an AI agent that lives on your machine �
 
 ---
 
+## Where things live
+
+| Repo | What it is |
+|---|---|
+| **[yoyai-app](https://github.com/yoy-ai/yoyai-app)** | The app — full source code, issues, discussions, releases |
+| **[registry](https://github.com/yoy-ai/registry)** | Live model registry the app reads weekly |
+| **yoy-ai** (this repo) | Profile README only — no source code here |
+
+---
+
 ## Why YOY exists
 
 Every AI assistant today stops at the same wall: **it can tell you what to do, but it can't do it.**
@@ -102,7 +112,7 @@ YOY runs **on your machine**, with **your** credentials. Your data doesn't get s
 | **macOS (Intel)** | `YOY-AI-<version>.dmg` | Signed & notarized (Developer ID) |
 | **Windows** | `YOY-AI-Setup-<version>.exe` | Signed installer |
 
-Grab the latest from the [releases page](../../releases/latest), or from [yoyai.io](https://yoyai.io).
+Grab the latest from the [releases page](https://github.com/yoy-ai/yoyai-app/releases/latest), or from [yoyai.io](https://yoyai.io).
 
 **macOS first launch:** the app is notarized by Apple, so Gatekeeper opens it without the "unidentified developer" warning. If you still see a prompt, right-click → Open.
 
@@ -142,7 +152,7 @@ We ask contributors to sign a lightweight CLA before a pull request is merged. T
 
 The **YOY AI** name, wordmark, and logo are trademarks of YOY AI Limited. Apache 2.0 grants you rights to the *code* — not to our brand. You're very welcome to fork and build; please don't ship it under our name or marks in a way that implies it's official.
 
-Full policy: [`TRADEMARK.md`](TRADEMARK.md).
+Full policy: [`TRADEMARK.md`](https://github.com/yoy-ai/yoyai-app/blob/main/TRADEMARK.md).
 
 ## Contributing
 
@@ -150,13 +160,13 @@ We actively want contributors. Bug reports, fixes, features, docs, translations 
 
 ```bash
 # Fork, then:
-git clone https://github.com/<you>/yoy-ai.git
-cd yoy-ai
+git clone https://github.com/<you>/yoyai-app.git
+cd yoyai-app
 # follow CONTRIBUTING.md for setup
 ```
 
 **Before you open a PR:**
-- Read [`CONTRIBUTING.md`](CONTRIBUTING.md) — branch naming, commit style, test commands.
+- Read [`CONTRIBUTING.md`](https://github.com/yoy-ai/yoyai-app/blob/main/CONTRIBUTING.md) — branch naming, commit style, test commands.
 - Run the test suite for the area you touched.
 - One logical change per PR. Small PRs get reviewed fast.
 - Sign the CLA (a bot will prompt you on your first PR).
@@ -177,7 +187,7 @@ Every release ships with notes describing what changed, what was fixed, and what
 | 1.7.0 | 2026-11 | Reliability and performance improvements |
 | 1.6.x | 2026-10 | Memory consolidation; code intelligence |
 
-See [CHANGELOG.md](CHANGELOG.md) and the [releases page](../../releases) for full history.
+See [CHANGELOG](https://github.com/yoy-ai/yoyai-app/releases) and the [releases page](https://github.com/yoy-ai/yoyai-app/releases) for full history.
 
 **Auto-update:** YOY checks for updates on launch and can install them silently. You can also update manually from the app menu.
 
@@ -206,8 +216,8 @@ We ship on macOS and Windows, we use it every day, and we're opening it up becau
 
 - 🌐 **Website** — [yoyai.io](https://yoyai.io)
 - ⬇️ **Download** — [yoyai.io/#download](https://yoyai.io/#download)
-- 🐛 **Issues** — [github.com/yoy-ai/yoy-ai/issues](../../issues)
-- 💬 **Discussions** — [github.com/yoy-ai/yoy-ai/discussions](../../discussions)
+- 🐛 **Issues** — [github.com/yoy-ai/yoyai-app/issues](https://github.com/yoy-ai/yoyai-app/issues)
+- 💬 **Discussions** — [github.com/yoy-ai/yoyai-app/discussions](https://github.com/yoy-ai/yoyai-app/discussions)
 
 ---
 
