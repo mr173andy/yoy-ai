@@ -130,6 +130,35 @@ context built in:
 
 A good AI agent should not require you to speak English to use it.
 
+### 🌐 YOY in your language — the website is localised in 19 languages
+
+Read about YOY AI in your own language, in your own market:
+
+| Language | Site |
+|---|---|
+| English | <https://yoyai.io/> |
+| 繁體中文（香港／台灣） | <https://yoyai.io/zh-hant/> |
+| 简体中文 | <https://yoyai.io/zh-hans/> |
+| 日本語 | <https://yoyai.io/ja/> |
+| 한국어 | <https://yoyai.io/ko/> |
+| हिन्दी | <https://yoyai.io/hi/> |
+| العربية | <https://yoyai.io/ar/> |
+| Español | <https://yoyai.io/es/> |
+| Français | <https://yoyai.io/fr/> |
+| Deutsch | <https://yoyai.io/de/> |
+| Italiano | <https://yoyai.io/it/> |
+| Polski | <https://yoyai.io/pl/> |
+| Português (Brasil) | <https://yoyai.io/pt/> |
+| Русский | <https://yoyai.io/ru/> |
+| ไทย | <https://yoyai.io/th/> |
+| Türkçe | <https://yoyai.io/tr/> |
+| Tiếng Việt | <https://yoyai.io/vi/> |
+| Bahasa Indonesia | <https://yoyai.io/id/> |
+| Bahasa Melayu | <https://yoyai.io/ms/> |
+
+The app interface speaks 23 languages; the website is published in 19 locales with per-language hreflang, so search engines in each market serve the right page.
+
+
 ---
 
 ## 🔒 Security & privacy posture
