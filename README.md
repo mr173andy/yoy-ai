@@ -130,20 +130,22 @@ context built in:
 
 A good AI agent should not require you to speak English to use it.
 
-**Website in your language** — the yoyai.io site is localised into 19 languages:
+**Website in your language** — the yoyai.io site is localised into 23 languages:
 
 | | |
 |---|---|
 | [English](https://yoyai.io/) | [繁體中文（香港）](https://yoyai.io/zh-hant/) |
-| [简体中文](https://yoyai.io/zh-hans/) | [日本語](https://yoyai.io/ja/) |
-| [한국어](https://yoyai.io/ko/) | [हिन्दी](https://yoyai.io/hi/) |
-| [العربية](https://yoyai.io/ar/) | [Español](https://yoyai.io/es/) |
-| [Français](https://yoyai.io/fr/) | [Deutsch](https://yoyai.io/de/) |
-| [Italiano](https://yoyai.io/it/) | [Português (Brasil)](https://yoyai.io/pt/) |
-| [Русский](https://yoyai.io/ru/) | [Türkçe](https://yoyai.io/tr/) |
+| [繁體中文（台灣）](https://yoyai.io/zh-tw/) | [简体中文](https://yoyai.io/zh-hans/) |
+| [日本語](https://yoyai.io/ja/) | [한국어](https://yoyai.io/ko/) |
+| [हिन्दी](https://yoyai.io/hi/) | [العربية](https://yoyai.io/ar/) |
+| [Español](https://yoyai.io/es/) | [Français](https://yoyai.io/fr/) |
+| [Deutsch](https://yoyai.io/de/) | [Italiano](https://yoyai.io/it/) |
+| [Português (Brasil)](https://yoyai.io/pt/) | [Русский](https://yoyai.io/ru/) |
+| [Українська](https://yoyai.io/uk/) | [Türkçe](https://yoyai.io/tr/) |
 | [ไทย](https://yoyai.io/th/) | [Tiếng Việt](https://yoyai.io/vi/) |
 | [Bahasa Indonesia](https://yoyai.io/id/) | [Bahasa Melayu](https://yoyai.io/ms/) |
-| [Polski](https://yoyai.io/pl/) |  |
+| [Polski](https://yoyai.io/pl/) | [Nederlands](https://yoyai.io/nl/) |
+| [Filipino](https://yoyai.io/fil/) |  |
 
 Each localised page speaks that market's language — including the product name,
 pricing, download instructions and FAQ — so people can read about YOY in their own language.
